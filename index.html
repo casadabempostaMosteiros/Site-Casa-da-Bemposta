@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Casa da Bemposta — Alojamento Local em Mosteiros, Alto Alentejo</title>
+  <meta name="description" content="Casa da Bemposta: um refúgio autêntico na aldeia de Mosteiros, no coração do Parque Natural da Serra de São Mamede, Arronches (Alto Alentejo).">
+  <meta property="og:title" content="A Casa da Bemposta">
+  <meta property="og:description" content="Onde o vagar Alentejano acontece. Alojamento Local em Mosteiros, Parque Natural da Serra de São Mamede.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.casadabemposta.pt/">
+  <link rel="canonical" href="https://www.casadabemposta.pt/">
+  <link rel="icon" type="image/png" href="Imagens/favicon.png">
+  <link rel="apple-touch-icon" href="Imagens/favicon.png">
+
+  <!-- Fontes do Google (fiéis ao site original) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Inter:wght@400;500&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+  <!-- ======================================================================
+       CABEÇALHO
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="header-logo" aria-label="A Casa da Bemposta — Início">
+        <img src="Imagens/logo-horizontal.png" alt="A Casa da Bemposta">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre" class="nav-link">A Casa da Bemposta</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#comodidades" class="nav-link">Comodidades</a></li>
+          <li><a href="#avisitar" class="nav-link">A visitar</a></li>
+          <li><a href="#contactos" class="nav-link">Contactos</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navMobile"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu móvel -->
+  <div class="nav-mobile" id="navMobile" aria-hidden="true">
+    <ul>
+      <li><a href="#sobre" class="nav-link">A Casa da Bemposta</a></li>
+      <li><a href="#galeria" class="nav-link">Galeria</a></li>
+      <li><a href="#comodidades" class="nav-link">Comodidades</a></li>
+      <li><a href="#avisitar" class="nav-link">A visitar</a></li>
+      <li><a href="experiencias-e-utilidades.html" class="nav-link">Experiências e Utilidades</a></li>
+      <li><a href="#contactos" class="nav-link">Contactos</a></li>
+    </ul>
+
+    <div class="nav-mobile__footer">
+      <button type="button" class="btn btn--primary" data-open-reserve>Reservar agora</button>
+      <a href="mailto:reservas@casadabemposta.pt" class="nav-mobile__email">reservas@casadabemposta.pt</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         1. HERO
+         ==================================================================== -->
+    <section class="hero" id="inicio" aria-label="Casa da Bemposta">
+      <img
+        src="Imagens/hero-casa.jpg"
+        alt="Casa da Bemposta na aldeia de Mosteiros, Alto Alentejo"
+        class="hero__img"
+      >
+      <div class="hero__overlay"></div>
+      <a href="#sobre" class="hero__scroll" aria-label="Descer para conhecer a casa">
+        <span>Descobrir</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ====================================================================
+         2. SOBRE — A CASA DA BEMPOSTA
+         ==================================================================== -->
+    <section class="section section--cream" id="sobre">
+      <div class="container sobre-grid">
+        <div class="sobre-media reveal">
+          <img
+            src="Imagens/sobre-casa.png"
+            alt="Fachada e detalhe acolhedor da Casa da Bemposta"
+          >
+        </div>
+
+        <div class="sobre-content reveal">
+          <span class="eyebrow">A Casa da Bemposta</span>
+          <h1>Onde o vagar<br><em>Alentejano</em> acontece</h1>
+
+          <p>
+            No coração do Parque Natural da Serra de São Mamede, a
+            <strong>Casa da Bemposta</strong> convida-o a descobrir a tranquilidade
+            e a autenticidade do Alto Alentejo.
+          </p>
+          <p>
+            Situada na aldeia de Mosteiros, rodeada por paisagens naturais, caminhos
+            rurais e o silêncio característico da região, é o refúgio ideal para quem
+            procura desacelerar, respirar ar puro e desfrutar da natureza em qualquer
+            época do ano.
+          </p>
+          <p>
+            Seja para explorar os trilhos da Serra de São Mamede, visitar a histórica
+            vila de Arronches, saborear a gastronomia regional ou simplesmente
+            descansar ao ritmo da natureza, a Casa da Bemposta é o ponto de partida
+            perfeito para uma estadia memorável.
+          </p>
+
+          <div class="sobre-cta">
+            <a href="#" class="btn btn--primary" data-open-reserve>Reservar agora</a>
+            <a href="experiencias-e-utilidades.html" class="btn btn--outline">Explorar a região</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. GALERIA — ESPAÇOS E DETALHES
+         ==================================================================== -->
+    <section class="section section--white" id="galeria">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">— Espaços e Detalhes</span>
+          <h2 class="section-title">O conforto de uma casa autêntica</h2>
+          <p class="section-lead">
+            Fotografias dos recantos da casa e da paisagem envolvente dos Mosteiros.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item reveal" data-lightbox="Imagens/galeria-1.png">
+            <img src="Imagens/galeria-1.png" alt="Espaço interior da Casa da Bemposta" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal" data-lightbox="Imagens/galeria-2.png">
+            <img src="Imagens/galeria-2.png" alt="Detalhe de decoração alentejana da Casa da Bemposta" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal" data-lightbox="Imagens/galeria-3.png">
+            <img src="Imagens/galeria-3.png" alt="Ambiente acolhedor na Casa da Bemposta" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal" data-lightbox="Imagens/galeria-4.png">
+            <img src="Imagens/galeria-4.png" alt="Recanto confortável da Casa da Bemposta" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal" data-lightbox="Imagens/galeria-5.png">
+            <img src="Imagens/galeria-5.png" alt="Paisagem e património envolvente em Mosteiros" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item reveal" data-lightbox="Imagens/galeria-6.png">
+            <img src="Imagens/galeria-6.png" alt="Detalhes e luz natural na Casa da Bemposta" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. A CASA — REFÚGIO DA ALDEIA
+         ==================================================================== -->
+    <section class="section section--cream" id="a-casa">
+      <div class="container acasa-grid">
+        <div class="acasa-content reveal">
+          <span class="eyebrow">— Refúgio da Aldeia</span>
+          <h2 class="section-title">Conforto de uma casa autêntica</h2>
+          <p>
+            Com um quarto confortável, uma casa de banho e uma acolhedora sala em
+            <em>open space</em> com cozinha totalmente equipada e sofá-cama, a casa
+            oferece o equilíbrio perfeito entre o charme tradicional alentejano e o
+            conforto moderno, proporcionando tudo o que precisa para uma estadia
+            tranquila, seja em casal, em família ou entre amigos.
+          </p>
+
+          <div class="acasa-highlights">
+            <div class="acasa-highlight">
+              <strong>1 Quarto</strong>
+              <span>Com ar condicionado</span>
+            </div>
+            <div class="acasa-highlight">
+              <strong>Sala Open Space</strong>
+              <span>Com sofá-cama</span>
+            </div>
+            <div class="acasa-highlight">
+              <strong>Cozinha Equipada</strong>
+              <span>Tudo para as suas refeições</span>
+            </div>
+            <div class="acasa-highlight">
+              <strong>Mosteiros, Arronches</strong>
+              <span>Serra de São Mamede</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acasa-media reveal">
+          <img
+            src="Imagens/a-casa.png"
+            alt="Sala e cozinha em open space da Casa da Bemposta"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. COMODIDADES — O ESSENCIAL (LISTA COM ÍCONES)
+         ==================================================================== -->
+    <section class="section section--white" id="comodidades">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">— Comodidades e Detalhes</span>
+          <h2 class="section-title section-title--navy">O essencial da Casa da Bemposta</h2>
+          <p class="section-lead">
+            Cada recanto foi preparado para proporcionar uma estadia serena e confortável,
+            combinando o vagar e a autenticidade alentejana com o conforto moderno.
+          </p>
+        </div>
+
+        <div class="amenities-icons-grid">
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/01-wifi.png" alt="Ícone Wi-Fi" loading="lazy">
+            <span>Wi-fi gratuito</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/02-placa.png" alt="Ícone placa de indução" loading="lazy">
+            <span>Placa de indução e cozinha equipada</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/03-cafe.png" alt="Ícone máquina de café" loading="lazy">
+            <span>Máquina de café expresso</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/04-torradeira.png" alt="Ícone torradeira e jarro elétrico" loading="lazy">
+            <span>Torradeira e jarro elétrico</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/05-loica.png" alt="Ícone loiça regional" loading="lazy">
+            <span>Loiça regional e utensílios completos</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/06-frigorifico.png" alt="Ícone frigorífico" loading="lazy">
+            <span>Frigorífico com congelador</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/07-mesa.png" alt="Ícone mesa de refeições" loading="lazy">
+            <span>Mesa de refeições em madeira</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/08-sofa-cama.png" alt="Ícone sofá-cama" loading="lazy">
+            <span>Sofá-cama confortável na sala</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/09-salamandra.png" alt="Ícone salamandra a lenha" loading="lazy">
+            <span>Salamandra acolhedora a lenha</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/10-ar-condicionado.png" alt="Ícone ar condicionado" loading="lazy">
+            <span>Ar condicionado e climatização</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/11-toalhas.png" alt="Ícone toalhas e sabonete" loading="lazy">
+            <span>Toalhas de algodão e sabonete artesanal</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/12-duche.png" alt="Ícone casa de banho" loading="lazy">
+            <span>Casa de banho com duche moderno</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/13-secador.png" alt="Ícone secador de cabelo" loading="lazy">
+            <span>Secador de cabelo disponível</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/14-vista-serra.png" alt="Ícone vista serra" loading="lazy">
+            <span>Janelas com vista para a serra</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/15-internet-rapida.png" alt="Ícone internet de alta velocidade" loading="lazy">
+            <span>Internet Wi-Fi de alta velocidade</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/16-tv.png" alt="Ícone televisão" loading="lazy">
+            <span>Televisão com canais por cabo</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/17-patio.png" alt="Ícone pátio exterior" loading="lazy">
+            <span>Pátio exterior e recanto de descanso</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/18-estacionamento.png" alt="Ícone estacionamento" loading="lazy">
+            <span>Estacionamento gratuito junto à casa</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/19-cesto.png" alt="Ícone cesto de boas-vindas" loading="lazy">
+            <span>Cesto de boas-vindas com sabores locais</span>
+          </div>
+          <div class="amenity-row reveal">
+            <img src="Imagens/icones/20-guias.png" alt="Ícone guias e mapas" loading="lazy">
+            <span>Guias e mapas da serra</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. COMODIDADES DO ALOJAMENTO (CARTÕES DE DESTAQUE)
+         ==================================================================== -->
+    <section class="section section--cream" id="comodidades-destaque">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">— Comodidades do Alojamento</span>
+          <h2 class="section-title">Conforto autêntico no Alto Alentejo</h2>
+          <p class="section-lead">
+            Espaços acolhedores e facilidades modernas preparadas para tornar a sua
+            estadia na Casa da Bemposta verdadeiramente serena, aliando tradição e
+            bem-estar no centro da aldeia dos Mosteiros.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="feature-card__num">01</span>
+            <h3>Cozinha/sala com ventoinha de teto</h3>
+            <p>
+              Zona de estar em <em>open space</em> perfeita para momentos acolhedores de
+              descanso e conversa durante todo o dia.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">02</span>
+            <h3>Cozinha Equipada</h3>
+            <p>
+              Cozinha totalmente equipada com placa, forno, frigorífico e utensílios
+              essenciais para confecionar confortavelmente as suas refeições com produtos
+              locais da região.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">03</span>
+            <h3>Internet &amp; Trabalho</h3>
+            <p>
+              Acesso à rede Wi-Fi de alta velocidade em toda a casa, garantindo
+              entretenimento e facilidade para quem necessita de trabalhar remotamente
+              em tranquilidade.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">04</span>
+            <h3>Pátio &amp; Vista Serra</h3>
+            <p>
+              Zona exterior ideal para tomar o pequeno-almoço ao ar livre enquanto
+              contempla a paisagem calma e verdejante da Serra de São Mamede.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">05</span>
+            <h3>Quarto com ar condicionado</h3>
+            <p>
+              Ambiente sereno e climatizado durante todas as estações do ano para noites
+              tranquilas de verdadeiro descanso.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">06</span>
+            <h3>Primeiros socorros</h3>
+            <p>
+              Estojo de primeiros socorros disponível no alojamento para maior segurança
+              e tranquilidade durante toda a sua estadia.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">07</span>
+            <h3>Não fumadores</h3>
+            <p>
+              Espaço interior livre de fumo, pensado para preservar o ar puro, o
+              conforto e o bem-estar de todos os hóspedes.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__num">08</span>
+            <h3>Informações</h3>
+            <p>
+              Guias, mapas e sugestões locais de património, restaurantes e percursos na
+              Serra de São Mamede disponíveis na casa e no site.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. A VISITAR — DESCUBRA O ALTO ALENTEJO
+         ==================================================================== -->
+    <section class="section section--white" id="avisitar">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">— Experiências e Utilidades</span>
+          <h2 class="section-title">Descubra o Alto Alentejo</h2>
+        </div>
+
+        <div class="visit-grid">
+          <article class="visit-card reveal">
+            <img src="Imagens/cat-patrimonio.png" alt="Património em Arronches e Mosteiros" loading="lazy">
+            <div class="visit-card__body">
+              <h3>Património</h3>
+              <p>Igrejas, museus, pontes históricas e monumentos perto do alojamento.</p>
+              <a href="experiencias-e-utilidades.html#patrimonio" class="btn btn--outline-light btn--sm">Ver mais</a>
+            </div>
+          </article>
+
+          <article class="visit-card reveal">
+            <img src="Imagens/cat-gastronomia.png" alt="Gastronomia típica do Alto Alentejo" loading="lazy">
+            <div class="visit-card__body">
+              <h3>Gastronomia</h3>
+              <p>Os mais conhecidos restaurantes e sabores tradicionais da região.</p>
+              <a href="experiencias-e-utilidades.html#gastronomia" class="btn btn--outline-light btn--sm">Ver mais</a>
+            </div>
+          </article>
+
+          <article class="visit-card reveal">
+            <img src="Imagens/cat-trilhos.png" alt="Trilhos na Serra de São Mamede" loading="lazy">
+            <div class="visit-card__body">
+              <h3>Trilhos</h3>
+              <p>Percursos pedestres e natureza pura na Serra de São Mamede.</p>
+              <a href="experiencias-e-utilidades.html#trilhos" class="btn btn--outline-light btn--sm">Ver mais</a>
+            </div>
+          </article>
+
+          <article class="visit-card reveal">
+            <img src="Imagens/cat-servicos.png" alt="Serviços e informações úteis" loading="lazy">
+            <div class="visit-card__body">
+              <h3>Serviços</h3>
+              <p>Informações úteis e contactos práticos para a sua estadia.</p>
+              <a href="experiencias-e-utilidades.html#informacoes" class="btn btn--outline-light btn--sm">Ver mais</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ / CONTACTOS
+       ====================================================================== -->
+  <footer class="site-footer" id="contactos">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Casa da Bemposta</h3>
+          <p>Um refúgio autêntico no Alto Alentejo.</p>
+        </div>
+
+        <div class="footer-info">
+          <a href="#inicio" class="footer-nav-link">Início</a>
+          <p class="footer-label">Contacto</p>
+          <p>Mosteiros, Parque Natural da Serra de São Mamede</p>
+          <p>7370 Arronches, Portugal</p>
+          <p><a href="mailto:reservas@casadabemposta.pt">reservas@casadabemposta.pt</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">
+          © 2026 Casa da Bemposta <span class="sep">-</span> Alojamento Local em Mosteiros, Alto Alentejo.
+        </p>
+        <p class="footer-bottom__region">Serra de São Mamede</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox da Galeria -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visualizar fotografia">
+    <button type="button" class="lightbox__btn lightbox__close" id="lightboxClose" aria-label="Fechar">×</button>
+    <button type="button" class="lightbox__btn lightbox__prev" id="lightboxPrev" aria-label="Foto anterior">‹</button>
+    <img src="" alt="" class="lightbox__img" id="lightboxImg">
+    <button type="button" class="lightbox__btn lightbox__next" id="lightboxNext" aria-label="Foto seguinte">›</button>
+    <div class="lightbox__caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- Modal de Pedido de Reserva -->
+  <div class="modal" id="reserveModal" aria-hidden="true" role="dialog" aria-labelledby="reserveTitle">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="reserveClose" aria-label="Fechar janela">×</button>
+      <h2 id="reserveTitle">Reservar estadia</h2>
+      <p class="modal__subtitle">
+        Indique as datas pretendidas e prepararemos o seu pedido de reserva para
+        <strong>reservas@casadabemposta.pt</strong>.
+      </p>
+
+      <form id="reserveForm">
+        <div class="form-grid">
+          <div class="form-group form-group--full">
+            <label for="resNome">Nome completo</label>
+            <input type="text" id="resNome" name="nome" required placeholder="O seu nome">
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="resEmail">E-mail</label>
+            <input type="email" id="resEmail" name="email" required placeholder="exemplo@email.pt">
+          </div>
+
+          <div class="form-group">
+            <label for="resCheckin">Check-in</label>
+            <input type="date" id="resCheckin" name="checkin" required>
+          </div>
+
+          <div class="form-group">
+            <label for="resCheckout">Check-out</label>
+            <input type="date" id="resCheckout" name="checkout" required>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="resHospedes">Número de hóspedes</label>
+            <select id="resHospedes" name="hospedes">
+              <option value="1 hóspede">1 hóspede</option>
+              <option value="2 hóspedes" selected>2 hóspedes</option>
+              <option value="3 hóspedes">3 hóspedes</option>
+              <option value="4 hóspedes">4 hóspedes</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="resMensagem">Mensagem (opcional)</label>
+            <textarea id="resMensagem" name="mensagem" rows="3" placeholder="Algum pedido especial ou questão?"></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary">Enviar pedido por e-mail</button>
+          <p class="form-note">Resposta habitualmente em menos de 24 horas.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Botão voltar ao topo -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+  <script src="Script/main.js"></script>
+</body>
+</html>

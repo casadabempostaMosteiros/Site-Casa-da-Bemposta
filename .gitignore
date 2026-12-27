@@ -1,0 +1,11 @@
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# Ficheiros temporários
+*.log
+*.tmp
