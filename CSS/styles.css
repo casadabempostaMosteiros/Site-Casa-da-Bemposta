@@ -928,13 +928,16 @@ ul {
   padding: 0;
   overflow: hidden;
   gap: 0;
+  flex-direction: row;
+  align-items: stretch;
 }
 
 .place-card__media {
   display: block;
   position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 10;
+  width: 180px;
+  min-height: 148px;
+  flex-shrink: 0;
   overflow: hidden;
   background-color: var(--color-sand);
 }
@@ -956,8 +959,14 @@ ul {
   flex-direction: column;
   justify-content: space-between;
   flex: 1;
-  gap: 18px;
-  padding: 22px 26px 26px;
+  min-width: 0;
+  gap: 14px;
+  padding: 20px 22px;
+}
+
+.place-card--with-media .place-card__body h3 {
+  font-size: 1.18rem;
+  margin-bottom: 8px;
 }
 
 .place-credit {
@@ -1501,5 +1510,15 @@ ul {
 
   .lightbox__next {
     right: 10px;
+  }
+
+  .place-card--with-media {
+    flex-direction: column;
+  }
+
+  .place-card__media {
+    width: 100%;
+    height: 180px;
+    min-height: 0;
   }
 }
